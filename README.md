@@ -1,56 +1,44 @@
 <p align="center">
-  <img src="assets/opening.svg" alt="Asher Menachem — Selected work: software, film, and experiments" width="100%">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/feature-presentation-still.webp"><img src="assets/feature-presentation.webp" width="100%" alt="Asher Menachem. I make things move. A reel of Afterglow, LensCue, and Deepframe."></picture>
 </p>
 
-I like to make stuff. Lately that’s meant turning a spare screen into a cinema, putting a teleprompter next to the camera, and finding the stories hidden inside photos.
+<p align="center"><b><a href="#01--afterglow">Afterglow</a>　/　<a href="#02--lenscue">LensCue</a>　/　<a href="#03--deepframe">Deepframe</a>　/　<a href="#the-workbench">Workbench</a>　/　<a href="#off-screen">Film &amp; news</a></b></p>
 
-## 01 / In the spotlight
+### 01 / Afterglow
 
-### Afterglow
-A full-screen movie and TV screensaver. Leave it running and it moves through artwork, title logos, and ratings on its own.
+<a href="https://afterglowcinema.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/afterglow-motion-still.webp"><img src="assets/afterglow-motion.webp" width="100%" alt="Motion preview of Afterglow: cinema artwork in full screen, followed by the screensaver controls."></picture></a>
 
-**[Open the screensaver ↗](https://afterglowcinema.vercel.app)** · [Source](https://github.com/ashermenachem/afterglow)
+A spare screen becomes a window into movies and TV. Move the pointer to browse; step back and let the artwork take over.
 
-[![Afterglow in full-screen mode, showing a title and ratings over movie artwork](https://raw.githubusercontent.com/ashermenachem/afterglow/main/docs/screensaver.jpg)](https://afterglowcinema.vercel.app)
+[**Run the screensaver ↗**](https://afterglowcinema.vercel.app)　·　[Source](https://github.com/ashermenachem/afterglow)
 
-### LensCue
-A Mac teleprompter that sits by the camera and follows your voice on-device. When you pause, your script pauses with you.
+### 02 / LensCue
 
-**[Get LensCue ↗](https://getlenscue.vercel.app)** · [Source](https://github.com/ashermenachem/LensCue)
+<a href="https://getlenscue.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/lenscue-motion-still.webp"><img src="assets/lenscue-motion.webp" width="100%" alt="Motion preview of LensCue: the Mac editor and an illustrated walkthrough of the script following speech."></picture></a>
 
-[![Animated walkthrough of LensCue following speech and holding during a pause](https://raw.githubusercontent.com/ashermenachem/LensCue/main/docs/assets/voice-follow.gif)](https://getlenscue.vercel.app)
+A teleprompter that puts your script next to the Mac’s camera. The voice-following runs on-device, and when you pause, the script pauses too.
 
-### Deepframe
-A private, in-browser photo explorer for the details a picture doesn’t show you at first: the camera, settings, and metadata. The photo stays on your device.
+[**Get LensCue ↗**](https://getlenscue.vercel.app)　·　[Source](https://github.com/ashermenachem/LensCue)
 
-**[Explore Deepframe ↗](https://ashermenachem.github.io/deepframe/)** · [Source](https://github.com/ashermenachem/deepframe)
+### 03 / Deepframe
 
-[![Deepframe’s photo and metadata interface](https://raw.githubusercontent.com/ashermenachem/deepframe/main/docs/preview.png)](https://ashermenachem.github.io/deepframe/)
+<a href="https://ashermenachem.github.io/deepframe/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/deepframe-motion-still.webp"><img src="assets/deepframe-motion.webp" width="100%" alt="Motion preview of Deepframe: the whole photo explorer, then a closer look at its metadata."></picture></a>
 
-## 02 / The rest of the workshop
+A photo has a story past the edges of the frame. Deepframe lets you explore the camera, settings, and other metadata without uploading the photo.
 
-| Project | What it does |
+[**Explore Deepframe ↗**](https://ashermenachem.github.io/deepframe/)　·　[Source](https://github.com/ashermenachem/deepframe)
+
+## The workbench
+
+| | |
 | :-- | :-- |
-| [**Glimpse**](https://github.com/ashermenachem/Glimpse) | Estimates GPA from the grades already visible in MyMilken, in a small browser widget. |
-| [**Asher Portal**](https://github.com/ashermenachem/asher-portal) | Puts real browser tabs and a terminal in the same Mac window. |
-| [**Asher Terminal**](https://github.com/ashermenachem/asher-terminal) | Renders live Mac telemetry as a continuously falling stream of code. |
-| [**Photo Forensics**](https://github.com/ashermenachem/photo-forensics) | Reads photo metadata locally in the terminal. |
+| [![Glimpse preview](https://raw.githubusercontent.com/ashermenachem/Glimpse/main/assets/banner.svg)](https://github.com/ashermenachem/Glimpse)<br>**[Glimpse](https://github.com/ashermenachem/Glimpse)** · A small GPA widget for MyMilken. | [![Asher Portal preview](https://raw.githubusercontent.com/ashermenachem/asher-portal/main/assets/hero-v1.1.svg)](https://github.com/ashermenachem/asher-portal)<br>**[Asher Portal](https://github.com/ashermenachem/asher-portal)** · Browser tabs and a terminal in one Mac window. |
+| [![Asher Terminal preview](https://raw.githubusercontent.com/ashermenachem/asher-terminal/main/assets/readme-hero.svg)](https://github.com/ashermenachem/asher-terminal)<br>**[Asher Terminal](https://github.com/ashermenachem/asher-terminal)** · Live Mac telemetry as falling code. | [![Photo Forensics preview](https://raw.githubusercontent.com/ashermenachem/photo-forensics/main/assets/terminal-preview.svg)](https://github.com/ashermenachem/photo-forensics)<br>**[Photo Forensics](https://github.com/ashermenachem/photo-forensics)** · A local command-line photo metadata tool. |
 
-<details>
-<summary>Open the workshop previews</summary>
+## Off screen
 
-| Glimpse | Asher Portal |
+| | |
 | :-- | :-- |
-| [![Glimpse project banner](https://raw.githubusercontent.com/ashermenachem/Glimpse/main/assets/banner.svg)](https://github.com/ashermenachem/Glimpse) | [![Asher Portal’s browser and terminal in one window](https://raw.githubusercontent.com/ashermenachem/asher-portal/main/assets/hero-v1.1.svg)](https://github.com/ashermenachem/asher-portal) |
+| [![Watch Same Guy in Charge](assets/film.webp)](https://same-guy-in-charge.vercel.app)<br>**[Watch the short ↗](https://same-guy-in-charge.vercel.app)** · A historical mockumentary about Napoleon’s rise. Directed by me, starring Jonah Rosensweig and me. | [![Explore the Unfiltered 1440 video feed](assets/editorial.webp)](https://unfiltered1440.vercel.app/watch)<br>**[Watch Unfiltered 1440 ↗](https://unfiltered1440.vercel.app/watch)** · Short visual news stories with a deeper read behind each one. |
 
-| Asher Terminal | Photo Forensics |
-| :-- | :-- |
-| [![Asher Terminal preview](https://raw.githubusercontent.com/ashermenachem/asher-terminal/main/assets/readme-hero.svg)](https://github.com/ashermenachem/asher-terminal) | [![Photo Forensics terminal interface](https://raw.githubusercontent.com/ashermenachem/photo-forensics/main/assets/terminal-preview.svg)](https://github.com/ashermenachem/photo-forensics) |
-
-</details>
-
-## 03 / Off GitHub
-
-**[Same Guy in Charge ↗](https://same-guy-in-charge.vercel.app)** · A short historical mockumentary about Napoleon’s rise. I directed it and played Napoleon.
-
-**[Unfiltered 1440 ↗](https://unfiltered1440.vercel.app/watch)** · A visual news project pairing short videos with full stories.
+<sub>Unfiltered preview: archival night sky, NPS / K. McCraren.</sub>
