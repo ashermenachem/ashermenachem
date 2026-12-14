@@ -42,3 +42,7 @@ A photo has a story past the edges of the frame. Deepframe lets you explore the 
 | [![Watch Same Guy in Charge](assets/film.webp)](https://same-guy-in-charge.vercel.app)<br>**[Watch the short ↗](https://same-guy-in-charge.vercel.app)** · A historical mockumentary about Napoleon’s rise. Directed by me, starring Jonah Rosensweig and me. | [![Explore the Unfiltered 1440 video feed](assets/editorial.webp)](https://unfiltered1440.vercel.app/watch)<br>**[Watch Unfiltered 1440 ↗](https://unfiltered1440.vercel.app/watch)** · Short visual news stories with a deeper read behind each one. |
 
 <sub>Unfiltered preview: archival night sky, NPS / K. McCraren.</sub>
+
+## Find me elsewhere
+
+[Instagram](https://www.instagram.com/ashermenachem/)　/　[TikTok](https://www.tiktok.com/@ashermenachem)　/　[YouTube](https://www.youtube.com/@ashermenachem)　/　[Snapchat](https://www.snapchat.com/add/asher.menachem)　/　[Letterboxd](https://letterboxd.com/ashermenachem/)　/　[Unfiltered 1440 on Instagram](https://www.instagram.com/unfiltered.1440/)
